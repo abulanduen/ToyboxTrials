@@ -59,7 +59,7 @@ plainly staged: they are not gameplay.
 | 0.0–4.2 | C `room` | Fade up in the huge playroom; the camera glides down from the room to the tabletop toy town (the Hub). Toys potter about the plaza. | music box, ticks |
 | 4.2–5.6 | G `dash` | Wind-Up Dash: racers sprinting down the course. "Some are faster." | pulse starts |
 | 5.6–7.0 | G `copycat` | Copycat Conductor: the instruments light the sequence. "Some are smarter." | |
-| 7.0–8.6 | G `hoopclash`/`blink` | Team basketball scramble / Blink Duel dashes. "…anything to win." | |
+| 7.0–8.6 | G `hoopclash` | Hoop Clash: a team scrambles for the ball under the basket. "…anything to win." | |
 | 8.6–10.0 | C `perch` | Over Pip's shoulder: he watches the plaza from the top of the Scoreboard. | |
 | 10.0–12.0 | C `andme` | Front: Pip snaps round to camera with a hop. "And me?" | |
 | 12.0–19.0 | C `heroic` | Low hero angle in the plaza: a toy spotlight clunks on, Pip puffs up, wings out, hops, turns his best side, leans in. | toy fanfare |
@@ -72,7 +72,7 @@ plainly staged: they are not gameplay.
 | 36.0–37.0 | C `sheepish` | Back in the plaza: Pip droops, looking away. | comic pause |
 | 37.0–39.2 | C `perkup` | Pip springs up, wings high. "But that's alright!" | build begins |
 | 39.2–42.4 | C `pavilion` | Pip on the Tournament Pavilion's finial; its party lights flicker on; on "I'm hosting" they blaze, a spotlight hits him and confetti bursts. | big hit at 41.5 |
-| 42.4–49.3 | G ×6 | Rapid cuts of real play: Red Light's STOP! catching a toy, Siege's chain lightning, Midnight Hunger, Hoop Hustle, Blink Duel, Hoop Clash… | main theme |
+| 42.4–49.3 | G ×5 | Rapid cuts of real play: Red Light's STOP! catching a toy, Siege's chain lightning, Hoop Hustle's shots dropping in, Midnight Hunger, Wind-Up Dash's swinging rocket gates | main theme |
 | 49.3–51.2 | C `you` | Pip turns from profile to the lens and points a wing. "Including you." | accent |
 | 51.2–53.0 | C `whatsay` | Extreme close: head cocked. "So, what do you say?" | pull back |
 | 53.0–58.5 | C `finale` | Pip on the Hub's fingerpost; the camera cranes up over the whole toy town; the Toybox Trials sign drops in at 55.5 with confetti; hold. | lift, title hit, button |
