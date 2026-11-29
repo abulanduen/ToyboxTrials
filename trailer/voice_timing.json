@@ -1,0 +1,94 @@
+{
+ "_comment": "Where each narration line starts in the trailer (seconds). edit.py splits the recording at its pauses and lays line N at lines[N].at (or later, if the previous line runs long). If the recording's pauses don't split cleanly into these lines, list the recording ranges yourself in 'segments' as [[start, end], …] in seconds, one per line, in order.",
+ "lines": [
+  {
+   "at": 0.6,
+   "text": "In this town, every toy dreams of being number one."
+  },
+  {
+   "at": 4.3,
+   "text": "Some are faster."
+  },
+  {
+   "at": 5.7,
+   "text": "Some are smarter."
+  },
+  {
+   "at": 7.1,
+   "text": "And some will do absolutely anything to win."
+  },
+  {
+   "at": 10.1,
+   "text": "And me?"
+  },
+  {
+   "at": 12.4,
+   "text": "I'm Pip."
+  },
+  {
+   "at": 14.0,
+   "text": "I was the first bird ever made."
+  },
+  {
+   "at": 16.6,
+   "text": "Sounds impressive, right?"
+  },
+  {
+   "at": 21.6,
+   "text": "Well… not exactly."
+  },
+  {
+   "at": 24.1,
+   "text": "You see, I've been here longer than anyone."
+  },
+  {
+   "at": 26.4,
+   "text": "I've seen every tournament. Every champion. Every ridiculous defeat."
+  },
+  {
+   "at": 31.6,
+   "text": "And somehow…"
+  },
+  {
+   "at": 33.6,
+   "text": "I've never won a single one."
+  },
+  {
+   "at": 37.2,
+   "text": "But that's alright!"
+  },
+  {
+   "at": 39.4,
+   "text": "Because this time…"
+  },
+  {
+   "at": 40.6,
+   "text": "I'm not competing."
+  },
+  {
+   "at": 41.5,
+   "text": "I'm hosting."
+  },
+  {
+   "at": 45.2,
+   "text": "And I've got a whole new batch of contenders arriving."
+  },
+  {
+   "at": 49.4,
+   "text": "Including you."
+  },
+  {
+   "at": 51.3,
+   "text": "So, what do you say?"
+  },
+  {
+   "at": 53.1,
+   "text": "Think you've got what it takes to reach the top?"
+  },
+  {
+   "at": 55.6,
+   "text": "Welcome to Toybox Trials!"
+  }
+ ],
+ "segments": null
+}

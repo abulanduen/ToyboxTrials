@@ -1,0 +1,196 @@
+{
+  "cues_file": "trailer/audio/cues.json",
+  "duration_s": 58.5,
+  "sample_rate": 48000,
+  "bit_depth": 24,
+  "tempo": {
+    "main_theme_beats": [
+      0,
+      8,
+      18,
+      26,
+      32,
+      36
+    ],
+    "main_theme_bpm": [
+      137.1,
+      133.3,
+      137.1,
+      144.0,
+      114.3
+    ]
+  },
+  "fanfare_bpm": 120.0,
+  "groove_bpm": 120.0,
+  "playroom_bpm_3_4": 72.0,
+  "master": {
+    "limiter_max_gr_db": -0.0,
+    "limiter_gr_over_1db_seconds": 0.0,
+    "master_gain_db": -2.4463756685469025,
+    "ffmpeg_calibration_trim_db": -0.18
+  },
+  "sfx_hit_offsets_s": {
+    "wind_up": 0.05,
+    "wind_down": 0.0,
+    "clockwork_tick": 0.0,
+    "spotlight_on": 0.05,
+    "stumble_bonk": 0.25,
+    "sour_note": 0.0,
+    "deflate_womp": 0.45,
+    "boing_wobble": 0.0,
+    "whoosh": 0.8,
+    "title_hit": 0.35,
+    "crowd_toys_cheer": 0.0,
+    "wing_flap": 0.0,
+    "tiny_footsteps": 0.0,
+    "pop_confetti": 0.0
+  },
+  "sfx_track_placements": [
+    {
+      "sfx": "tiny_footsteps",
+      "hit_at": 4.9,
+      "file_starts_at": 4.9,
+      "gain_db": -9.0
+    },
+    {
+      "sfx": "wing_flap",
+      "hit_at": 10.15,
+      "file_starts_at": 10.15,
+      "gain_db": -7.0
+    },
+    {
+      "sfx": "spotlight_on",
+      "hit_at": 12.0,
+      "file_starts_at": 11.95,
+      "gain_db": -5.0
+    },
+    {
+      "sfx": "wind_down",
+      "hit_at": 19.0,
+      "file_starts_at": 19.0,
+      "gain_db": -4.0
+    },
+    {
+      "sfx": "tiny_footsteps",
+      "hit_at": 21.55,
+      "file_starts_at": 21.55,
+      "gain_db": -13.0
+    },
+    {
+      "sfx": "stumble_bonk",
+      "hit_at": 26.6,
+      "file_starts_at": 26.35,
+      "gain_db": -4.0
+    },
+    {
+      "sfx": "sour_note",
+      "hit_at": 29.4,
+      "file_starts_at": 29.4,
+      "gain_db": -7.0
+    },
+    {
+      "sfx": "deflate_womp",
+      "hit_at": 32.7,
+      "file_starts_at": 32.25,
+      "gain_db": -4.0
+    },
+    {
+      "sfx": "boing_wobble",
+      "hit_at": 35.0,
+      "file_starts_at": 35.0,
+      "gain_db": -4.0
+    },
+    {
+      "sfx": "wind_up",
+      "hit_at": 37.1,
+      "file_starts_at": 37.05,
+      "gain_db": -7.0
+    },
+    {
+      "sfx": "pop_confetti",
+      "hit_at": 41.5,
+      "file_starts_at": 41.5,
+      "gain_db": -4.0
+    },
+    {
+      "sfx": "crowd_toys_cheer",
+      "hit_at": 41.6,
+      "file_starts_at": 41.6,
+      "gain_db": -9.0
+    },
+    {
+      "sfx": "whoosh",
+      "hit_at": 45.0,
+      "file_starts_at": 44.2,
+      "gain_db": -10.0
+    },
+    {
+      "sfx": "wing_flap",
+      "hit_at": 53.05,
+      "file_starts_at": 53.05,
+      "gain_db": -10.0
+    },
+    {
+      "sfx": "whoosh",
+      "hit_at": 55.5,
+      "file_starts_at": 54.7,
+      "gain_db": -8.0
+    },
+    {
+      "sfx": "title_hit",
+      "hit_at": 55.5,
+      "file_starts_at": 55.15,
+      "gain_db": -4.0
+    },
+    {
+      "sfx": "crowd_toys_cheer",
+      "hit_at": 57.65,
+      "file_starts_at": 57.65,
+      "gain_db": -14.0
+    }
+  ],
+  "internal_lufs_music": -16.18,
+  "sample_peak_dbfs_music": -1.95,
+  "truepeak_est_dbtp_music": -1.94,
+  "dc_offset_music": [
+    -1.756542501375222e-07,
+    -3.060241811754631e-07
+  ],
+  "ffmpeg_loudnorm": {
+    "music.wav": {
+      "I": -16.01,
+      "TP": -1.92,
+      "LRA": 10.7
+    },
+    "sfx_track.wav": {
+      "I": -22.68,
+      "TP": -6.05,
+      "LRA": 18.6
+    },
+    "preview_music_plus_sfx.wav": {
+      "I": -15.62,
+      "TP": -1.42,
+      "LRA": 11.0
+    }
+  },
+  "silence_checks": {
+    "dropout": {
+      "from": 19.75,
+      "to": 21.45,
+      "rms_dbfs": -150.6,
+      "peak_dbfs": -121.0
+    },
+    "comic_pause": {
+      "from": 36.05,
+      "to": 36.95,
+      "rms_dbfs": -56.0,
+      "peak_dbfs": -32.2
+    },
+    "last_50ms": {
+      "from": 58.45,
+      "to": 58.5,
+      "rms_dbfs": -64.6,
+      "peak_dbfs": -49.2
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_comment": "The trailer's cut. Each segment plays `dur` seconds of a frame folder (trailer/<src>/00000.png …, rendered at `fps`) starting `in` seconds into it. Cinematic shots (cinematics/…) are staged; gameplay (footage/…) is real play recorded from the game's build. Edit, then: python3 trailer/scripts/edit.py",
+  "fps": 30,
+  "end": 58.5,
+  "segments": [
+    { "src": "cinematics/room", "in": 0, "dur": 4.2, "note": "1 The Playroom" },
+    { "src": "footage/dash", "in": 0.4, "dur": 1.4, "note": "G: Some are faster" },
+    { "src": "footage/copycat", "in": 0.4, "dur": 1.4, "note": "G: Some are smarter" },
+    { "src": "footage/hoopclash", "in": 0.3, "dur": 1.6, "note": "G: anything to win" },
+    { "src": "cinematics/perch", "in": 0, "dur": 1.4 },
+    { "src": "cinematics/andme", "in": 0, "dur": 2.0, "note": "2 Meet Pip: And me?" },
+    { "src": "cinematics/heroic", "in": 0, "dur": 7.0, "note": "spotlight 12.0" },
+    { "src": "cinematics/awkward", "in": 0, "dur": 5.0, "note": "drop-out 19.0" },
+    { "src": "cinematics/board", "in": 0, "dur": 2.0, "note": "3 Confession" },
+    { "src": "cinematics/race", "in": 0, "dur": 2.6, "note": "memory: stumble 26.6" },
+    { "src": "cinematics/notes", "in": 0, "dur": 2.8, "note": "memory: sour note 29.4" },
+    { "src": "cinematics/early", "in": 0, "dur": 2.8, "note": "memory: early celebration 32.2" },
+    { "src": "cinematics/ko", "in": 0, "dur": 1.8, "note": "memory: knocked out 35.0" },
+    { "src": "cinematics/sheepish", "in": 0, "dur": 1.0, "note": "comic pause" },
+    { "src": "cinematics/perkup", "in": 0, "dur": 2.2, "note": "4 The reveal" },
+    { "src": "cinematics/pavilion", "in": 0, "dur": 3.2, "note": "I'm hosting 41.5" },
+    { "src": "footage/redlight", "in": 0.55, "dur": 1.15, "note": "G: STOP! … Out!" },
+    { "src": "footage/siege", "in": 0.3, "dur": 1.15, "note": "G: chain lightning" },
+    { "src": "footage/midnight", "in": 0.3, "dur": 1.15, "note": "G" },
+    { "src": "footage/blink", "in": 0.3, "dur": 1.15, "note": "G" },
+    { "src": "footage/hoophustle", "in": 0.6, "dur": 1.15, "note": "G" },
+    { "src": "footage/hoopclash", "in": 1.6, "dur": 1.15, "note": "G" },
+    { "src": "cinematics/you", "in": 0, "dur": 1.9, "note": "5 Including you" },
+    { "src": "cinematics/whatsay", "in": 0, "dur": 1.8, "note": "So, what do you say?" },
+    { "src": "cinematics/finale", "in": 0, "dur": 5.5, "note": "6 Title 55.5" }
+  ]
+}

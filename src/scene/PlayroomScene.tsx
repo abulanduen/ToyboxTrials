@@ -44,7 +44,7 @@ const QUALITY: Record<Quality, { dpr: [number, number]; shadow: [number, number]
 /** Bloom's mip chain: 5 levels instead of the default 8 (the glow is a soft rim, not a wide haze). */
 const BLOOM_LEVELS = 5;
 
-function Lights({ quality }: { quality: Quality }) {
+export function Lights({ quality }: { quality: Quality }) {
   const q = QUALITY[quality];
   const sun = useRef<THREE.DirectionalLight>(null!);
   const spot = useRef<THREE.SpotLight>(null!);

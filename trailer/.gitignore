@@ -1,0 +1,10 @@
+# Rendered frames, built stage, scratch and exports are reproducible and large: kept out of git.
+cinematics/
+footage/
+stage-dist/
+exports/
+audio/preview_music_plus_sfx.wav
+# The score and effects are rebuilt byte-for-byte by scripts/audio/compose.py from audio/cues.json.
+audio/*.wav
+audio/stems/
+audio/sfx/

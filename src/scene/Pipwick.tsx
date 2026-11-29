@@ -30,7 +30,7 @@ const CAP = PALETTE.inkPurple;
 
 /** The merged static body, built once (≈ 3.5 cm tall to the top of the cap, before SCALE). */
 let bodyGeo: THREE.BufferGeometry | null = null;
-function pipwickBody() {
+export function pipwickBody() {
   if (bodyGeo) return bodyGeo;
   const k = new Kit();
   // feet and wire legs
@@ -62,9 +62,9 @@ function pipwickBody() {
   return bodyGeo;
 }
 
-const wingGeo = new THREE.SphereGeometry(0.62, 12, 8).scale(0.22, 0.72, 1).translate(0, -0.45, 0);
-const keyGeo = new THREE.TorusGeometry(0.2, 0.065, 6, 14);
-const keyStemGeo = new THREE.CylinderGeometry(0.05, 0.05, 0.4, 6).rotateX(Math.PI / 2);
+export const wingGeo = new THREE.SphereGeometry(0.62, 12, 8).scale(0.22, 0.72, 1).translate(0, -0.45, 0);
+export const keyGeo = new THREE.TorusGeometry(0.2, 0.065, 6, 14);
+export const keyStemGeo = new THREE.CylinderGeometry(0.05, 0.05, 0.4, 6).rotateX(Math.PI / 2);
 
 const wrap = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
 

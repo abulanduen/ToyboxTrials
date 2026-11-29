@@ -1,0 +1,46 @@
+{
+  "_comment": "Cue sheet for the Toybox Trials trailer score. All times are in seconds from the first frame. Edit these when the cut changes, then run: python3 trailer/scripts/audio/compose.py",
+  "sample_rate": 48000,
+  "end": 58.5,
+
+  "scene1_playroom_start": 0.0,
+  "scene1_pulse_start": 5.0,
+
+  "scene2_meet_pip_start": 10.0,
+  "scene2_fanfare_hit": 12.0,
+  "scene2_fanfare_end": 17.5,
+  "scene2_dropout": 19.0,
+  "scene2_tiptoe_start": 21.5,
+
+  "scene3_confession_start": 24.0,
+  "scene3_gag_stumble_bonk": 26.6,
+  "scene3_gag_sour_note": 29.4,
+  "scene3_gag_early_celebration": 32.2,
+  "scene3_gag_early_celebration_womp_offset": 0.5,
+  "scene3_gag_knockout_boing": 35.0,
+  "scene3_pause_start": 36.0,
+
+  "scene4_reveal_start": 37.0,
+  "scene4_hosting_hit": 41.5,
+
+  "scene5_challenge_start": 45.0,
+  "scene5_including_you_accent": 49.5,
+  "scene5_speech_duck_start": 50.0,
+  "scene5_speech_duck_end": 53.0,
+  "scene5_speech_duck_db": 4.0,
+
+  "scene6_invitation_lift": 53.0,
+  "scene6_title_hit": 55.5,
+  "scene6_button_note": 57.6,
+
+  "_voice_comment": "Estimated narration windows. During these the score's 300 Hz-3 kHz band is dipped by voice_dip_db (smooth ramps). Replace with the real line timings when the voiceover arrives; use [] to disable.",
+  "voice_dip_db": 3.0,
+  "voice_windows": [
+    [1.5, 4.8], [6.0, 9.6],
+    [10.1, 11.8], [17.6, 18.9],
+    [24.2, 26.3], [27.2, 29.1], [30.0, 31.9], [33.2, 34.8],
+    [37.3, 41.2], [42.6, 44.8],
+    [45.3, 49.3], [50.0, 53.0],
+    [53.3, 55.3], [56.0, 57.4]
+  ]
+}
