@@ -4,7 +4,7 @@
   "end": 58.5,
   "segments": [
     { "src": "cinematics/room", "in": 0, "dur": 4.2, "note": "1 The Playroom" },
-    { "src": "footage/dash", "in": 0.4, "dur": 1.4, "note": "G: Some are faster" },
+    { "src": "footage/dash", "in": 0.3, "dur": 1.4, "note": "G: Some are faster" },
     { "src": "footage/copycat", "in": 0.4, "dur": 1.4, "note": "G: Some are smarter" },
     { "src": "footage/hoopclash", "in": 0.3, "dur": 1.6, "note": "G: anything to win" },
     { "src": "cinematics/perch", "in": 0, "dur": 1.4 },
