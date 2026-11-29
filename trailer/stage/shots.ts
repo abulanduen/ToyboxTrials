@@ -514,7 +514,7 @@ export const SHOTS: Record<string, Shot> = {
       r.logo.opacity = lo;
       r.logo.scale = t < reveal ? 0.6 : lerp(0.6, 1.0, easeOut(span(t, reveal - 0.1, reveal + 0.3))) + 0.08 * Math.sin(Math.PI * span(t, reveal + 0.15, reveal + 0.55));
       r.logo.y = -22;
-      r.logo.x = -21;
+      r.logo.x = 24; // right of the fingerpost: Pip (hopping on its top) stays in view
       r.props.confetti = { x: F.x, y: F.y + 3, z: F.z, t: t >= reveal ? t - reveal : -1 };
     },
   },
