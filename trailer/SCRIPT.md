@@ -8,10 +8,45 @@ self-appointed Welcomer of the Playroom. Two lines are trailer fiction, not game
 - **"I'm hosting"**: in the game, the Tournament Curator runs the Pavilion and Pipwick welcomes
   newcomers. Here Pip hosts. That's trailer comedy; the game is unchanged.
 
-Timings are the preview's. The real voiceover wins: when `audio/pip_voiceover.mp3` arrives, line
-starts are measured and the cut is re-timed (see README.md, "Adding the voiceover").
+The table below is the original script, which the preview was timed to. The final cut uses the
+recorded voiceover (`audio/pip_voiceover.mp3`, 35.1 s), cut into 24 phrases and placed by
+`voice_timing.json`.
 
-## Narration with target timings
+## As recorded (final cut)
+
+The recorded wording differs slightly from the script: "Some are fast, some are clever",
+"Pretty impressive, right?", "I've watched every tournament…" (the line "I've been here longer than
+anyone" was not recorded) and "…contenders coming". No line lands late and nothing is sped up.
+
+| In (s) | Phrase | Over |
+|---|---|---|
+| 0.60 | In this town, every toy dreams of being number one. | the Playroom |
+| 4.30 | Some are fast, | Wind-Up Dash |
+| 5.70 | some are clever, | Copycat Conductor |
+| 6.82 | and some will do absolutely anything to win. | Hoop Clash → Pip's perch |
+| 10.10 | And me? | Pip turns |
+| 12.40 | I'm Pip. | spotlight on |
+| 14.00 | I was the very first bird ever made. | |
+| 16.60 | Pretty impressive, right? | |
+| 19.0–21.5 | *(silence: the music runs down)* | |
+| 21.60 | Well, not exactly. | |
+| 24.10 | You see, | the Scoreboard |
+| 25.50 | I've watched every tournament, | memory: the race |
+| 27.30 | every champion, | |
+| 28.50 | every ridiculous defeat. | memory: the sour note |
+| 31.60 | And somehow, | memory: celebrating early |
+| 33.60 | I've never won a single one. | memory: knocked out |
+| 37.20 | But that's all right, | Pip perks up |
+| 39.40 | because this time, | the Pavilion |
+| 40.45 | I'm not competing. | |
+| 41.50 | I'm hosting, | the big hit |
+| 45.20 | and I've got a whole new batch of contenders coming. | gameplay |
+| 49.40 | Including you. | Pip points |
+| 51.30 | So, what do you say? | close-up |
+| 53.10 | Think you've got what it takes to reach the top? | the finale |
+| 55.60 | Welcome to Toybox Trials. | the title |
+
+## Original script (the preview's timing)
 
 | # | Scene | Target in (s) | Line | Delivery |
 |---|---|---|---|---|

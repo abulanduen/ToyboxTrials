@@ -8,3 +8,5 @@ audio/preview_music_plus_sfx.wav
 audio/*.wav
 audio/stems/
 audio/sfx/
+audio/pip_voiceover.mp3
+scripts/__pycache__/

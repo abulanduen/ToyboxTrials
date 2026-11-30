@@ -98,12 +98,12 @@ def place_voice(voice, timing, tmp):
     """Cuts the recording into its lines and lays them on the timeline. Returns (wav, placements)."""
     segs = split_voice(voice, tmp)
     lines = timing['lines']
-    if len(segs) != len(lines):
-        print(f'  note: found {len(segs)} spoken segments for {len(lines)} script lines; '
-              'set "segments" in voice_timing.json to say which recording ranges are which line (see README).')
     manual = timing.get('segments')
     if manual:
         segs = [tuple(x) for x in manual]
+    elif len(segs) != len(lines):
+        print(f'  note: found {len(segs)} spoken segments for {len(lines)} script lines; '
+              'set "segments" in voice_timing.json to say which recording ranges are which line (see README).')
     placements, prev_end = [], 0.0
     for i, (a, b) in enumerate(segs):
         target = lines[i]['at'] if i < len(lines) else prev_end + 0.3
